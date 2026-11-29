@@ -5,6 +5,9 @@ import { BriefIcon, type BriefIconName } from "@/components/BriefIcon";
 import { useApp } from "@/features/i18n/I18nProvider";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Switch } from "@/components/ui/switch";
+import { useDiscoverPreferences } from "@/features/discover/DiscoverPreferences";
+import { categoryKey } from "@/features/discover/useDiscoverFeed";
+import type { DiscoverCategory } from "@/features/discover/types";
 import { nativeBridge } from "@/features/native/nativeBridge";
 import type { LanguagePreference, ThemePreference, User } from "@/features/briefing/types";
 
@@ -18,10 +21,17 @@ export const Route = createFileRoute("/settings")({ component: SettingsPage, hea
 
 function SettingsPage() {
   const { t, user, setInterfaceLanguage, setBriefingLanguage, setTheme, setNotification } = useApp();
-  return <div><PageHeader title={t("settingsTitle")} subtitle={t("settingsSubtitle")} /><div className="space-y-5"><SettingsSection icon="language" title={t("language")}><SelectRow label={t("interfaceLanguage")} value={user.preferredLanguage} onValueChange={(value) => setInterfaceLanguage(value as LanguagePreference)} options={[["auto", t("automatic")], ["bg", t("bulgarian")], ["en", t("english")]]} /><SelectRow label={t("briefingLanguage")} value={user.briefingLanguage} onValueChange={(value) => setBriefingLanguage(value as User["briefingLanguage"])} options={[["same", t("sameAsInterface")], ["bg", t("bulgarian")], ["en", t("english")]]} /></SettingsSection><SettingsSection icon="theme" title={t("theme")} hint={t("appearanceHint")}><SelectRow label={t("theme")} value={user.theme} onValueChange={(value) => setTheme(value as ThemePreference)} options={[["system", t("system")], ["light", t("light")], ["dark", t("dark")]]} /></SettingsSection><SettingsSection icon="briefUpdates" title={t("notifications")} hint={t("notificationsHint")}><ToggleRow label={t("morningBriefing")} checked={user.notificationPreferences.morningBriefing} onCheckedChange={(value) => setNotification("morningBriefing", value)} /><ToggleRow label={t("importantUpdates")} checked={user.notificationPreferences.importantUpdates} onCheckedChange={(value) => setNotification("importantUpdates", value)} /><ToggleRow label={t("eveningRecap")} checked={user.notificationPreferences.eveningRecap} onCheckedChange={(value) => setNotification("eveningRecap", value)} /></SettingsSection><LiveNotificationTestSection /></div></div>;
+  return <div><PageHeader title={t("settingsTitle")} subtitle={t("settingsSubtitle")} /><div className="space-y-5"><SettingsSection icon="language" title={t("language")}><SelectRow label={t("interfaceLanguage")} value={user.preferredLanguage} onValueChange={(value) => setInterfaceLanguage(value as LanguagePreference)} options={[["auto", t("automatic")], ["bg", t("bulgarian")], ["en", t("english")]]} /><SelectRow label={t("briefingLanguage")} value={user.briefingLanguage} onValueChange={(value) => setBriefingLanguage(value as User["briefingLanguage"])} options={[["same", t("sameAsInterface")], ["bg", t("bulgarian")], ["en", t("english")]]} /></SettingsSection><SettingsSection icon="theme" title={t("theme")} hint={t("appearanceHint")}><SelectRow label={t("theme")} value={user.theme} onValueChange={(value) => setTheme(value as ThemePreference)} options={[["system", t("system")], ["light", t("light")], ["dark", t("dark")]]} /></SettingsSection><SettingsSection icon="briefUpdates" title={t("notifications")} hint={t("notificationsHint")}><ToggleRow label={t("morningBriefing")} checked={user.notificationPreferences.morningBriefing} onCheckedChange={(value) => setNotification("morningBriefing", value)} /><ToggleRow label={t("importantUpdates")} checked={user.notificationPreferences.importantUpdates} onCheckedChange={(value) => setNotification("importantUpdates", value)} /><ToggleRow label={t("eveningRecap")} checked={user.notificationPreferences.eveningRecap} onCheckedChange={(value) => setNotification("eveningRecap", value)} /></SettingsSection><InterestsSection /><LiveNotificationTestSection /></div></div>;
 }
 
 /** Development/debug-only trigger for the native Live Notification POC. Hidden in production web builds. */
+const interestCategories: DiscoverCategory[] = ["bulgaria", "world", "technology", "science", "business", "education", "green", "culture", "explainers"];
+function InterestsSection() {
+  const { t } = useApp();
+  const { preferences, toggleCategory } = useDiscoverPreferences();
+  return <SettingsSection icon="discover" title={t("interests")} hint={t("interestsHint")}>{interestCategories.map((category) => <ToggleRow key={category} label={t(categoryKey(category))} checked={preferences.preferredCategories.includes(category)} onCheckedChange={() => toggleCategory(category)} />)}</SettingsSection>;
+}
+
 function LiveNotificationTestSection() {
   const [status, setStatus] = useState<string>("—");
   if (!import.meta.env.DEV && !nativeBridge.isNativeApp()) return null;

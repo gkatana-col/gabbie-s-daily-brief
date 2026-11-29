@@ -20,6 +20,7 @@ interface DiscoverPreferencesValue {
   hide: (id: string) => void;
   notInterested: (topicKey: string) => void;
   setPersonalization: (enabled: boolean) => void;
+  toggleCategory: (category: DiscoverPreferences["preferredCategories"][number]) => void;
   reset: () => void;
 }
 
@@ -36,6 +37,7 @@ export function DiscoverPreferencesProvider({ children }: { children: ReactNode 
     hide: (id) => setState((s) => ({ ...s, hiddenStories: [...s.hiddenStories, id] })),
     notInterested: (topicKey) => setState((s) => ({ ...s, blockedTopics: [...s.blockedTopics, topicKey] })),
     setPersonalization: (personalizationEnabled) => setState((s) => ({ ...s, personalizationEnabled })),
+    toggleCategory: (category) => setState((s) => ({ ...s, preferredCategories: s.preferredCategories.includes(category) ? s.preferredCategories.filter((c) => c !== category) : [...s.preferredCategories, category] })),
     reset: () => setState(mockDiscoverPreferences),
   }), [state, language]);
   return <Context.Provider value={value}>{children}</Context.Provider>;

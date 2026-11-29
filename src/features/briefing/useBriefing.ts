@@ -35,7 +35,10 @@ export function useBriefing(type: BriefingType) {
     input.weather = liveWeather.status === "ok" && liveWeather.reading ? toWeatherData(liveWeather.reading, briefingLanguage) : null;
     // Discover stays a separate module; the briefing only receives its top few ranked stories as plain news input.
     const ranked = rankDiscoverStories(discoverFeedProvider.getSnapshot(), { ...preferences, language: briefingLanguage }, discoverFeedProvider.now());
-    input.news = toBriefingNews(ranked, (story) => getTranslation(briefingLanguage, categoryKey(story.category)), 3);
+    // Personalization: stories from the user's chosen interests come first in the briefing.
+    const interests = preferences.personalizationEnabled ? preferences.preferredCategories : [];
+    const personal = [...ranked.filter((story) => interests.includes(story.category)), ...ranked.filter((story) => !interests.includes(story.category))];
+    input.news = toBriefingNews(personal, (story) => getTranslation(briefingLanguage, categoryKey(story.category)), 3);
     return generateCachedBriefing(input);
   }, [briefingLanguage, type, user, preferences, nativeCalendar, liveWeather]);
 }

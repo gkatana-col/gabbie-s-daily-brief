@@ -24,6 +24,15 @@ const conditions: Record<string, [string, string]> = {
   clear: ["Ясно", "Clear"], mostlyClear: ["Предимно ясно", "Mostly clear"], partly: ["Частично облачно", "Partly cloudy"], overcast: ["Облачно", "Overcast"],
   fog: ["Мъгла", "Fog"], drizzle: ["Ръмеж", "Drizzle"], rain: ["Дъжд", "Rain"], snow: ["Сняг", "Snow"], showers: ["Превалявания", "Showers"], storm: ["Гръмотевична буря", "Thunderstorm"],
 };
+export type WeatherMood = "clear" | "cloudy" | "rain" | "snow" | "storm";
+/** WMO weather code → broad mood used for the app's background tint. */
+export function weatherMood(code: number): WeatherMood {
+  if (code <= 1) return "clear";
+  if (code <= 48) return "cloudy";
+  if (code <= 67 || (code >= 80 && code <= 82)) return "rain";
+  if (code <= 86) return "snow";
+  return "storm";
+}
 /** WMO weather code → localized condition. */
 export function conditionFor(code: number, language: ResolvedLanguage): string {
   const key = code === 0 ? "clear" : code === 1 ? "mostlyClear" : code === 2 ? "partly" : code === 3 ? "overcast" : code <= 48 ? "fog" : code <= 57 ? "drizzle" : code <= 67 ? "rain" : code <= 77 ? "snow" : code <= 82 ? "showers" : code <= 86 ? "snow" : "storm";
