@@ -1,0 +1,684 @@
+{
+  "meta": {
+    "name": " Daily Brief",
+    "package": "@ws-g2u9ahxdnulazzwvf5k7/235d60c0-3cfd-4adb-a826-a80f3ac11a2b",
+    "version": "1.0.0",
+    "framework": "react",
+    "css_framework": "tailwind",
+    "starter_template": "custom_design_system_tailwind",
+    "theme_files": [
+      "src/styles.css"
+    ],
+    "source_type": "local",
+    "source_manifest": {
+      "#enrichment": "675684ff8d4e28da6b2c5e774c2c988132edaf7501faa91c40eaeefebd70c382",
+      ".gitignore": "6d9e901a692b46a83707c245fb03bc91",
+      ".lovable/north-star/north-star.md": "1fb15378a4508c44e79068acddc5fc0d",
+      ".lovable/plan/core-ai-briefing-engine-2026-10-03.md": "61546519d8388f281cd1b1fe17f44c9a",
+      ".lovable/plan/gabbie-brief-foundation-2026-10-03.md": "d44712e8c5f4a1c9bf957336ab8df395",
+      ".lovable/project.json": "672766feb171ee51d4d69f7b03aa6537",
+      ".prettierignore": "7279a476f196a2da5f7edd18db568dc6",
+      ".prettierrc": "185ef0234746ab738ac1ab6cec5e2bd9",
+      "AGENTS.md": "73f2d9d774ab4da709fa263130726acf",
+      "ANDROID_INTEGRATION.md": "f717b657867e377397fe31016efffb46",
+      "README.md": "251c6966f60bb0b5bebb31b235278774",
+      "android/.gitignore": "3b32d4444aec69367c207fac5a7a7c21",
+      "android/app/.gitignore": "9b42dc175edf959773d592d02297bf8d",
+      "android/app/build.gradle": "3330f405da0cc812a30aad0fede89d45",
+      "android/app/capacitor.build.gradle": "b863e425fbde80251bd3c68ac8ccba02",
+      "android/app/proguard-rules.pro": "adf6f233b18261975991f1825834afc7",
+      "android/app/src/androidTest/java/com/getcapacitor/myapp/ExampleInstrumentedTest.java": "fbaf7cc870c663eb52dcf218531c439d",
+      "android/app/src/main/AndroidManifest.xml": "a220140bcd9067a56bf750177fa3f40b",
+      "android/app/src/main/java/com/brief/app/BriefCalendarPlugin.java": "65e25d20252280d4daa158a75161fbb5",
+      "android/app/src/main/java/com/brief/app/BriefLiveNotificationPlugin.java": "96373667a078b619e18b310364272b1f",
+      "android/app/src/main/java/com/brief/app/BriefPeriodReceiver.java": "642ff355c0e730bc8683e9af8458387c",
+      "android/app/src/main/java/com/brief/app/BriefPlatformPlugin.java": "16cf0b11b2b77c7b9ef641c7a78b43d6",
+      "android/app/src/main/java/com/brief/app/BriefSchedule.java": "967333c5517b9fdbf5d813858b3deb92",
+      "android/app/src/main/java/com/brief/app/BriefTimeOfDayTheme.java": "3ae6bbb595aa06dcbb68bfc06b3981af",
+      "android/app/src/main/java/com/brief/app/BriefWidgetProvider.java": "87b29619c3831e7edaf2266eca72d1b4",
+      "android/app/src/main/java/com/brief/app/MainActivity.java": "de05d8fbe2712388c3fd7e807ae0f118",
+      "android/app/src/main/java/com/brief/app/SamsungLiveNotificationExtras.java": "e2055260973ae167091618582ab164b6",
+      "android/app/src/main/res/drawable-land-hdpi/splash.png": "f7a80786dd355bd39014e58027aa6e19",
+      "android/app/src/main/res/drawable-land-mdpi/splash.png": "acc976d4a36479233371a53021525c0c",
+      "android/app/src/main/res/drawable-land-xhdpi/splash.png": "b8c72969bc1f78aab71a76035360d4af",
+      "android/app/src/main/res/drawable-land-xxhdpi/splash.png": "f87e988387b07d843905f38b084929fb",
+      "android/app/src/main/res/drawable-land-xxxhdpi/splash.png": "055a69553b16b0bf5f72094a2e459fc7",
+      "android/app/src/main/res/drawable-port-hdpi/splash.png": "5eb10d16c81338abe8bbc033d49638a8",
+      "android/app/src/main/res/drawable-port-mdpi/splash.png": "d855a76a5070c8e6fcfd83a27549bdce",
+      "android/app/src/main/res/drawable-port-xhdpi/splash.png": "df100b2a36bdb98b711cca58941728de",
+      "android/app/src/main/res/drawable-port-xxhdpi/splash.png": "2c1b668364e815256f67b71dcdfa4d6e",
+      "android/app/src/main/res/drawable-port-xxxhdpi/splash.png": "b5b1b22b59abe686c1df0d74a423d034",
+      "android/app/src/main/res/drawable-v24/ic_launcher_foreground.xml": "53a6c064d1f26ae56bf3803c51c7af2e",
+      "android/app/src/main/res/drawable/brief_widget_bg.xml": "d5f8a55cf87f589fb0b35eb0c3d14e1e",
+      "android/app/src/main/res/drawable/ic_brief_logo.xml": "737c5f7ab436474870e1327aecb48287",
+      "android/app/src/main/res/drawable/ic_launcher_background.xml": "04116413bdb242080a5cb731e7c192e5",
+      "android/app/src/main/res/drawable/splash.png": "acc976d4a36479233371a53021525c0c",
+      "android/app/src/main/res/layout/activity_main.xml": "e90567494113cdcc5c7375afaa5c5c6a",
+      "android/app/src/main/res/layout/brief_widget.xml": "2341cc9841c4637eb27db4cc49a98ce2",
+      "android/app/src/main/res/mipmap-hdpi/ic_launcher.png": "e612b99fdc06e089e1a1943acc7e3577",
+      "android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png": "73b1e06d769fa08a9c3b8328cc15fd75",
+      "android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png": "e612b99fdc06e089e1a1943acc7e3577",
+      "android/app/src/main/res/mipmap-mdpi/ic_launcher.png": "8737a65c0d2a5acb0cf565c20d1fa2de",
+      "android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png": "5b77e8aec8b17eed320a97567c7cb8bf",
+      "android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png": "8737a65c0d2a5acb0cf565c20d1fa2de",
+      "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png": "3d7c6478e3854147b0938dea5a015c36",
+      "android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png": "15cdded29b9877ac98c5931024c5da5d",
+      "android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png": "3d7c6478e3854147b0938dea5a015c36",
+      "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png": "64428a9a6e86e7d56fdfe75bcf1e7957",
+      "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png": "4e9584ecc16d1fc75afb798688ce576f",
+      "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png": "64428a9a6e86e7d56fdfe75bcf1e7957",
+      "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": "607f596ada7856aa8d56f23c491605aa",
+      "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png": "ed3696b7c52d9747411a475dbe3fa34a",
+      "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png": "607f596ada7856aa8d56f23c491605aa",
+      "android/app/src/main/res/values/ic_launcher_background.xml": "3abeecece29b699431fa30fd8d9aed0c",
+      "android/app/src/main/res/values/strings.xml": "16497fa0a5f50c19f91eb00bb4181f82",
+      "android/app/src/main/res/values/styles.xml": "27f54b0c2231b4b9111b295e52c7c26f",
+      "android/app/src/main/res/xml/brief_widget_info.xml": "0dde11d8181ccfe6376a855adb04e9f1",
+      "android/app/src/main/res/xml/file_paths.xml": "7d26940811a3a4901e3ae59629b36242",
+      "android/app/src/test/java/com/getcapacitor/myapp/ExampleUnitTest.java": "e91b4501c14da821682fa5c26a16d616",
+      "android/build.gradle": "682315a426653617c6a74fc12bef55b6",
+      "android/capacitor.settings.gradle": "455ebb7f9fe84a6974da6bdae43097c2",
+      "android/gradle.properties": "f98c2b8e37a22f1c24b47bea9c90fed1",
+      "android/gradle/wrapper/gradle-wrapper.jar": "15a2cd45cb049056c465b481d6eabb3c",
+      "android/gradle/wrapper/gradle-wrapper.properties": "b36518772e2fbdd2ea85192b1d327884",
+      "android/gradlew": "794669d78aef1dd5c7d889ef618b311a",
+      "android/gradlew.bat": "7dd1a1fde1043efef3d624e3cb720522",
+      "android/settings.gradle": "f6cd925b3f859e23c3d819fe2459e0e4",
+      "android/variables.gradle": "4b3fce8ea2a515a9d2e47e74757172ec",
+      "bunfig.toml": "89115995d9de72fdfc894e16b1e75297",
+      "capacitor.config.ts": "3b834a86b12c04d364fdd6109aaa44f1",
+      "components.json": "30d3d035361ce807021f5c54620962e9",
+      "eslint.config.js": "345bdd57e188e0e4525edcd00e5003f5",
+      "package.json": "e6685e3e05356b14b21098330c6fe67d",
+      "public/apple-touch-icon.png": "e8af9c448952bf5160f1b001760e0242",
+      "public/brief-debug.apk": "442f330d0e47ced8552201f315137265",
+      "public/favicon.png": "658f9d13fdeb2f4583cc50bebfef57b9",
+      "public/icon-192.png": "8b996a73bdeb40afdf12e033b3bd1955",
+      "public/icon-512.png": "7cfea8b42ebba443e22cd9df2d7572f9",
+      "public/manifest.webmanifest": "9a919ab7b97a98f8546fe67ea6903a58",
+      "public/robots.txt": "f9dff89adf98833e676de2205921996a",
+      "roadmap.md": "2ca59062214a716621b3a63176385ebc",
+      "src/assets/discover-education.jpg": "3dbf9dfb723147a800253c44408e360e",
+      "src/assets/discover-energy.jpg": "f9757a37dd7cbfd36e444984b17eb2b5",
+      "src/assets/discover-sofia.jpg": "32dcf32f1d47f75af92bd59c024a1129",
+      "src/assets/discover-tech.jpg": "35049bded4a35e7f5db21d26a58ca305",
+      "src/components/BriefIcon.tsx": "d6b805754cb4523c38245938bdc89bb0",
+      "src/components/briefing/BriefingCards.tsx": "3349d3f09143a7c074700ac0e3ba2440",
+      "src/components/discover/DiscoverArticleView.tsx": "119e0c3d5dae8f8cd701a57d9e677dc7",
+      "src/components/discover/DiscoverCategoryTabs.tsx": "02e11ef3777bbf26f571ee6754c8788a",
+      "src/components/discover/DiscoverFeed.tsx": "a3270b0e8e2237893060c3d844d2103c",
+      "src/components/discover/DiscoverStoryCard.tsx": "aec1d789a0da32855fad4b3d211fb0d5",
+      "src/components/layout/AppShell.tsx": "da662e5fe137d80b7dd3b73f8aff3a70",
+      "src/components/ui/accordion.tsx": "55f9dda62b4e3913c9b23e5015a86aef",
+      "src/components/ui/alert-dialog.tsx": "96350e949e9b7b674545430a410ab89c",
+      "src/components/ui/alert.tsx": "f993d7e96b1e25ce50e68ed97e11d2a8",
+      "src/components/ui/aspect-ratio.tsx": "c5c364545e1b25a94e9e752cd67ad048",
+      "src/components/ui/avatar.tsx": "72989cd32f72c4122802540ef32525a5",
+      "src/components/ui/badge.tsx": "81cade001fc4260f9943e18dcd79449b",
+      "src/components/ui/breadcrumb.tsx": "bb9ac254f12662b20d5d50b84308bf3a",
+      "src/components/ui/button.tsx": "7d07d520f486b12bd47373d694ecd2ee",
+      "src/components/ui/calendar.tsx": "d849cc610e2683271f3f1c47d093cf30",
+      "src/components/ui/card.tsx": "d6c48ea36221b9cdc3576d305d12d5d5",
+      "src/components/ui/carousel.tsx": "e324c68ae00cd5aed49317638abd429a",
+      "src/components/ui/chart.tsx": "6a3baf94f2e89f1f97d4d7a28f3622d2",
+      "src/components/ui/checkbox.tsx": "f78aac270ca482c8c2cb907ef6260462",
+      "src/components/ui/collapsible.tsx": "767631bbc344945c236f185f4078d71d",
+      "src/components/ui/command.tsx": "014782599cc838b021ec68b07ad4ea02",
+      "src/components/ui/context-menu.tsx": "3ba8244ea23df34a1dba92f3a1230dad",
+      "src/components/ui/dialog.tsx": "ef4fe8e7de8675730afe3d633b260e09",
+      "src/components/ui/drawer.tsx": "8be333e8fd8e42576b1b5f72f07f4337",
+      "src/components/ui/dropdown-menu.tsx": "28d6e98d3c7811fc0514bfa69416f087",
+      "src/components/ui/form.tsx": "1b0aa6302b9017ea2a1307c22a1d2983",
+      "src/components/ui/hover-card.tsx": "1442794c5ca2a78d69e4e613b315ed3d",
+      "src/components/ui/input-otp.tsx": "65625f2f1c4d731a760aeed7b54459d1",
+      "src/components/ui/input.tsx": "1d4cc52a4cd8afb3e18e45bda942bb8a",
+      "src/components/ui/label.tsx": "7e35df4ca8edd0835efd97ca7937ef92",
+      "src/components/ui/menubar.tsx": "3c4121a1e78d3f424a7295381a8997d3",
+      "src/components/ui/navigation-menu.tsx": "e85351147a02b29577ff83d188b63c24",
+      "src/components/ui/pagination.tsx": "fac6cdbb4bbf78b273d85cd36d6cbb49",
+      "src/components/ui/popover.tsx": "f18aa1da2144f25ee60795c539c51bcd",
+      "src/components/ui/progress.tsx": "55c462e5c9dd678dcf2c0c510b014ac4",
+      "src/components/ui/radio-group.tsx": "0e1ace237a5da3197e3eb1e6683faba9",
+      "src/components/ui/resizable.tsx": "d9fcb9203c749fcab4e125a99bb12a86",
+      "src/components/ui/scroll-area.tsx": "87b65d3eb26f2b02ff35a7acea585ba5",
+      "src/components/ui/select.tsx": "31ea1bbd6671833b010b2e852c8a55d0",
+      "src/components/ui/separator.tsx": "433d163c4ffa00b59398a0c293198b5e",
+      "src/components/ui/sheet.tsx": "0221fbf97b69611b47fcbc10bb27669a",
+      "src/components/ui/sidebar.tsx": "83c1623eb50ebc370d7b1b84a542e369",
+      "src/components/ui/skeleton.tsx": "41b182e6e2fc3805960d41e767d4a972",
+      "src/components/ui/slider.tsx": "4752f1bfa26426988d325599e01c335b",
+      "src/components/ui/sonner.tsx": "97f59f60be3413196d095fcbf7383216",
+      "src/components/ui/switch.tsx": "82f5d8b0c59bb7ff305caa9f502e79ff",
+      "src/components/ui/table.tsx": "7cc889989d53894b659903c73aded96e",
+      "src/components/ui/tabs.tsx": "56e725558c2ce72c18243bf51717f385",
+      "src/components/ui/textarea.tsx": "c7aad96fb9545210d53135a96c76ed6b",
+      "src/components/ui/toggle-group.tsx": "ac26383acf721d116ca8e3ab5c5355d5",
+      "src/components/ui/toggle.tsx": "ee8c5adac74e7242b85b544db1a8fbad",
+      "src/components/ui/tooltip.tsx": "67d71db5a1ab935695d1def497f5b8a6",
+      "src/components/widget/BriefHomeWidget.tsx": "9a111cbb2eccaeaf08d2c1fd543d744b",
+      "src/features/briefing/briefingEngine.ts": "a792e762d7b21c8b6c0be0f5f929aa60",
+      "src/features/briefing/briefingScheduler.ts": "2ccef9b29010cea5170ee7c94ada99d0",
+      "src/features/briefing/mockData.ts": "1e73b5602a7d4d97d46fb39a24be3824",
+      "src/features/briefing/types.ts": "6aa2388ed9e5245030ca453d3ef808c6",
+      "src/features/briefing/useBriefing.test.ts": "81c16180564ef2badef54afdbe12cfac",
+      "src/features/briefing/useBriefing.ts": "53b9f31b79e8bd378c71f5e9b5cea7ce",
+      "src/features/discover/DiscoverPreferences.tsx": "6e154ca279c037a1b3aa2e4fc6685631",
+      "src/features/discover/MockDiscoverFeedProvider.ts": "6fa8b6ef9c132ddeeea9fb1a8000f83a",
+      "src/features/discover/discoverEngine.ts": "bb1f15cb956b0f34e5e1723cd597f873",
+      "src/features/discover/translations.ts": "7f6e5eca77cdef93c005ba7e7104c5f4",
+      "src/features/discover/types.ts": "795add0719689567e7fad3b08cceb9cf",
+      "src/features/discover/useDiscoverFeed.ts": "92b032a2f40f4ecd436f14beeb137a45",
+      "src/features/i18n/I18nProvider.tsx": "9dd4edae8262c33a17e1b9ad9b9d1772",
+      "src/features/i18n/translations.ts": "ea59e1b590adee381c1f5525d371d7ae",
+      "src/features/native/NowBarSync.tsx": "8b71f56b4b2b62b315fbea3959aa8b59",
+      "src/features/native/calendarProvider.ts": "a793d142ae1303c89a1c5da92707c8a8",
+      "src/features/native/capacitorBridge.ts": "2ddf3721ec845680569a56f91caf44ad",
+      "src/features/native/liveNotification.ts": "c04780e261ca9b5bfa3cb8ad0145c027",
+      "src/features/native/nativeBridge.ts": "acf26e2be05cf08d04b79b1b4761fe48",
+      "src/features/native/nowBarMapping.ts": "a00296014bad19e515ae097c9574d372",
+      "src/features/native/platformCapabilities.ts": "ab2d246b0c5afc08ec51f253fce9e06c",
+      "src/features/native/providers.ts": "bd1954eb237524c26979ad43604e81f0",
+      "src/features/native/types.ts": "40a3f035617219ce2d57b1a415c96683",
+      "src/features/native/useNativeCalendar.ts": "074e60723d091de5f371e678f860f91c",
+      "src/features/weather/useWeather.ts": "16d81103b76e02ca0811a1a2bc3587b6",
+      "src/features/weather/weatherService.ts": "9a37442201dd757c90f7578bc9aec7ca",
+      "src/features/widget/BriefWidgetDataProvider.ts": "b86cacd789a5ee9205c0ba0cf077cbe8",
+      "src/features/widget/types.ts": "37f44233f37eb5e1de03b4b0b8689570",
+      "src/hooks/use-mobile.tsx": "c0a0bdd4638c391a1dd06ac82074e60b",
+      "src/lib/error-capture.ts": "f630d9686a9a989170f22eff4de7b30d",
+      "src/lib/error-page.ts": "8da0ddd7569bac2676b9a5c8edff8a36",
+      "src/lib/lovable-error-reporting.ts": "0367e03b7d71917510e4dc1cdae172ec",
+      "src/lib/utils.ts": "d9837f38cc05303254571985e3164050",
+      "src/routeTree.gen.ts": "34da97194d75e71957e0c077d16406d0",
+      "src/router.tsx": "8f905e713b0eba7fa8148b7995a708c9",
+      "src/routes/README.md": "b3a2f259b66fd1a11f54b6d5ac83bf57",
+      "src/routes/__root.tsx": "98fe8abb58a0690190ce632ae63a0258",
+      "src/routes/calendar.tsx": "0aeebdcf3b4f997283305a88e2ff139b",
+      "src/routes/index.tsx": "b96c1cb784634911f355df1c0ec67f99",
+      "src/routes/news.$storyId.tsx": "65af239716f90bc23c074b61861c4452",
+      "src/routes/news.index.tsx": "1b09f3471bb6a5bb224b5225f235099e",
+      "src/routes/settings.tsx": "ea7c20c4f183cc424340ba3de667dba3",
+      "src/routes/today.tsx": "5188e6575df5abea276b6cc7b65187ed",
+      "src/routes/widget-preview.tsx": "956c65419e56f3f3461c344ddff67ac6",
+      "src/server.ts": "c7bbc49bb70e318af618d92775ee0f27",
+      "src/start.ts": "0502f82c58afce5012b4c102e6fe2437",
+      "src/styles.css": "e24d81df92fb9cfce2c95d7e445b33f0",
+      "src/test/app-routing.test.tsx": "dda0393c89450a1e5b7874b424dca80d",
+      "src/test/brief-widget.test.ts": "8953d6fa6ac1719985b1c041b4f4ed72",
+      "src/test/briefing-engine.test.ts": "9b18e12bad44b876b3d2bc38569767d3",
+      "src/test/discover-engine.test.ts": "9cb40640f18f3fb665464fc4954033f1",
+      "src/test/native-bridge.test.ts": "00745c3868766f43cd3eda6f99246721",
+      "src/test/native-calendar.test.ts": "96d7e556f14f0bd955f293bf4a85a5d8",
+      "src/test/native-live-notification.test.ts": "70641927afe70c81577d3a42dcb2c3d5",
+      "src/test/native-platform-info.test.ts": "e3b46aac560f91911871cb3a7e97210e",
+      "src/test/setup.ts": "ef5807c07db57482ab718e40246688a2",
+      "src/test/translations.test.ts": "81827a09bf4b49d4b964823843022812",
+      "src/test/weather-service.test.ts": "abaae0703e5dc0509eb44912c21724d2",
+      "tsconfig.json": "3d34aff71739a382bec105bad1c6948f",
+      "vite.config.ts": "ddf8173643bc6eb5c44ffcf3df4db806",
+      "vitest.config.ts": "cdf9aff9538e6bc3eb92842264b030a9"
+    },
+    "pipeline_version": 8
+  },
+  "tokens": {
+    "color": [
+      {
+        "name": "--background",
+        "raw": "oklch(0.97 0.012 85)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--foreground",
+        "raw": "oklch(0.25 0.022 165)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--card",
+        "raw": "oklch(0.995 0.006 85)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--card-foreground",
+        "raw": "oklch(0.25 0.022 165)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--popover",
+        "raw": "oklch(0.995 0.006 85)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--popover-foreground",
+        "raw": "oklch(0.25 0.022 165)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--primary",
+        "raw": "oklch(0.3 0.01 250)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--primary-foreground",
+        "raw": "oklch(0.985 0.006 85)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--secondary",
+        "raw": "oklch(0.93 0.015 84)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--secondary-foreground",
+        "raw": "oklch(0.28 0.025 165)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--muted",
+        "raw": "oklch(0.93 0.012 82)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--muted-foreground",
+        "raw": "oklch(0.49 0.025 195)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--accent",
+        "raw": "oklch(1 0 0)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--accent-foreground",
+        "raw": "oklch(0.3 0.01 250)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--destructive",
+        "raw": "oklch(0.577 0.245 27.325)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--destructive-foreground",
+        "raw": "oklch(0.984 0.003 247.858)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--border",
+        "raw": "oklch(0.88 0.018 85)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--input",
+        "raw": "oklch(0.88 0.018 85)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--ring",
+        "raw": "oklch(0.6 0.01 250)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--accent-strong",
+        "raw": "oklch(0.85 0.005 250)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--chart-1",
+        "raw": "oklch(0.646 0.222 41.116)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--chart-2",
+        "raw": "oklch(0.6 0.118 184.704)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--chart-3",
+        "raw": "oklch(0.398 0.07 227.392)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--chart-4",
+        "raw": "oklch(0.828 0.189 84.429)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--chart-5",
+        "raw": "oklch(0.769 0.188 70.08)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--sidebar",
+        "raw": "oklch(0.984 0.003 247.858)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--sidebar-foreground",
+        "raw": "oklch(0.129 0.042 264.695)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--sidebar-primary",
+        "raw": "oklch(0.208 0.042 265.755)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--sidebar-primary-foreground",
+        "raw": "oklch(0.984 0.003 247.858)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--sidebar-accent",
+        "raw": "oklch(0.968 0.007 247.896)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--sidebar-accent-foreground",
+        "raw": "oklch(0.208 0.042 265.755)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--sidebar-border",
+        "raw": "oklch(0.929 0.013 255.508)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--sidebar-ring",
+        "raw": "oklch(0.704 0.04 256.788)",
+        "source": "src/styles.css"
+      }
+    ],
+    "typography": [
+      {
+        "name": "--font-sans",
+        "raw": "\"DM Sans\", sans-serif",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--font-display",
+        "raw": "\"Manrope\", sans-serif",
+        "source": "src/styles.css"
+      }
+    ],
+    "radius": [
+      {
+        "name": "--radius-sm",
+        "raw": "calc(var(--radius) - 4px)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--radius-md",
+        "raw": "calc(var(--radius) - 2px)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--radius-xl",
+        "raw": "calc(var(--radius) + 4px)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--radius-2xl",
+        "raw": "calc(var(--radius) + 8px)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--radius-3xl",
+        "raw": "calc(var(--radius) + 12px)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--radius-4xl",
+        "raw": "calc(var(--radius) + 16px)",
+        "source": "src/styles.css"
+      },
+      {
+        "name": "--radius",
+        "raw": "0.75rem",
+        "source": "src/styles.css"
+      }
+    ],
+    "shadow": [
+      {
+        "name": "--shadow-card",
+        "raw": "0 10px 34px oklch(0.28 0.025 165 / 0.065)",
+        "source": "src/styles.css"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "BriefIcon",
+      "file": "src/components/BriefIcon",
+      "import_path": ""
+    },
+    {
+      "name": "GreetingCard",
+      "file": "src/components/briefing/BriefingCards",
+      "import_path": ""
+    },
+    {
+      "name": "DailySummaryCard",
+      "file": "src/components/briefing/BriefingCards",
+      "import_path": ""
+    },
+    {
+      "name": "PriorityCard",
+      "file": "src/components/briefing/BriefingCards",
+      "import_path": ""
+    },
+    {
+      "name": "CalendarCard",
+      "file": "src/components/briefing/BriefingCards",
+      "import_path": ""
+    },
+    {
+      "name": "WeatherCard",
+      "file": "src/components/briefing/BriefingCards",
+      "import_path": ""
+    },
+    {
+      "name": "NewsCard",
+      "file": "src/components/briefing/BriefingCards",
+      "import_path": ""
+    },
+    {
+      "name": "InsightCard",
+      "file": "src/components/briefing/BriefingCards",
+      "import_path": ""
+    },
+    {
+      "name": "EveningRecapCard",
+      "file": "src/components/briefing/BriefingCards",
+      "import_path": ""
+    },
+    {
+      "name": "DiscoverArticleView",
+      "file": "src/components/discover/DiscoverArticleView",
+      "import_path": ""
+    },
+    {
+      "name": "DiscoverCategoryTabs",
+      "file": "src/components/discover/DiscoverCategoryTabs",
+      "import_path": ""
+    },
+    {
+      "name": "DiscoverFeed",
+      "file": "src/components/discover/DiscoverFeed",
+      "import_path": ""
+    },
+    {
+      "name": "DiscoverStoryCard",
+      "file": "src/components/discover/DiscoverStoryCard",
+      "import_path": "",
+      "props": [
+        {
+          "name": "story",
+          "type": "any",
+          "required": true
+        },
+        {
+          "name": "variant",
+          "type": "enum",
+          "values": [
+            "top",
+            "default"
+          ],
+          "default": "default"
+        },
+        {
+          "name": "saved",
+          "type": "boolean",
+          "required": true
+        },
+        {
+          "name": "personalized",
+          "type": "boolean",
+          "required": true
+        },
+        {
+          "name": "onSave",
+          "type": "function",
+          "required": true
+        },
+        {
+          "name": "onHide",
+          "type": "function",
+          "required": true
+        },
+        {
+          "name": "onNotInterested",
+          "type": "function",
+          "required": true
+        },
+        {
+          "name": "onOpen",
+          "type": "function"
+        }
+      ]
+    },
+    {
+      "name": "AppShell",
+      "file": "src/components/layout/AppShell",
+      "import_path": ""
+    },
+    {
+      "name": "Button",
+      "file": "src/components/ui/button",
+      "import_path": "",
+      "props": [
+        {
+          "name": "variant",
+          "type": "enum",
+          "values": [
+            "default",
+            "destructive",
+            "outline",
+            "secondary",
+            "ghost",
+            "link"
+          ],
+          "default": "default"
+        },
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "default",
+            "sm",
+            "lg",
+            "icon"
+          ],
+          "default": "default"
+        },
+        {
+          "name": "asChild",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "name": "BriefHomeWidget",
+      "file": "src/components/widget/BriefHomeWidget",
+      "import_path": "",
+      "props": [
+        {
+          "name": "data",
+          "type": "any",
+          "required": true
+        },
+        {
+          "name": "size",
+          "type": "any",
+          "default": "4x2"
+        },
+        {
+          "name": "onActivate",
+          "type": "function"
+        },
+        {
+          "name": "className",
+          "type": "string",
+          "default": "widget-heading"
+        },
+        {
+          "name": "openLabel",
+          "type": "string",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "DiscoverPreferencesProvider",
+      "file": "src/features/discover/DiscoverPreferences",
+      "import_path": ""
+    },
+    {
+      "name": "MockDiscoverFeedProvider",
+      "file": "src/features/discover/MockDiscoverFeedProvider",
+      "import_path": ""
+    },
+    {
+      "name": "AppProvider",
+      "file": "src/features/i18n/I18nProvider",
+      "import_path": ""
+    },
+    {
+      "name": "NowBarSync",
+      "file": "src/features/native/NowBarSync",
+      "import_path": ""
+    },
+    {
+      "name": "WebNowBarAdapter",
+      "file": "src/features/native/providers",
+      "import_path": ""
+    },
+    {
+      "name": "BridgeNowBarAdapter",
+      "file": "src/features/native/providers",
+      "import_path": ""
+    }
+  ],
+  "assets": [
+    {
+      "file": "src/assets/discover-education.jpg",
+      "kind": "image",
+      "format": "jpg"
+    },
+    {
+      "file": "src/assets/discover-energy.jpg",
+      "kind": "image",
+      "format": "jpg"
+    },
+    {
+      "file": "src/assets/discover-sofia.jpg",
+      "kind": "image",
+      "format": "jpg"
+    },
+    {
+      "file": "src/assets/discover-tech.jpg",
+      "kind": "image",
+      "format": "jpg"
+    }
+  ]
+}
