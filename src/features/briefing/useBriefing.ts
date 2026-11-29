@@ -16,6 +16,9 @@ import type { BriefingInput, BriefingType } from "./types";
 export function applyNativeCalendar(input: BriefingInput, nativeCalendar: Pick<NativeCalendarState, "status" | "items">): BriefingInput {
   // Browser keeps demo data; on the device only real events are shown (none when denied/empty, never mock).
   if (nativeCalendar.status === "web") return input;
+  // Real device data must be evaluated against the real current time and timezone, not the demo date.
+  const deviceTimezone = Intl.DateTimeFormat().resolvedOptions().timeZone || input.userPreferences.timezone;
+  input = { ...input, currentDateTime: new Date().toISOString(), userPreferences: { ...input.userPreferences, timezone: deviceTimezone } };
   if (nativeCalendar.status !== "ok") return { ...input, calendarEvents: [] };
   // CalendarEvent stores only user-defined importance ("critical" is engine-computed), so map it down; the engine re-scores anyway.
   return { ...input, calendarEvents: nativeCalendar.items.map(({ importance, ...item }) => ({ ...item, importance: importance === "critical" ? "high" as const : importance })) };
